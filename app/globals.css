@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.siteTitle {
+  font-family: 'Playfair Display', serif; /* Change the font */
+  font-size: 3rem;  /* Increase size */
+  font-weight: bold; /* Make it bold */
+  color: #222; /* Darker color for contrast */
+  text-align: center; /* Center it */
+  margin-top: 10px;
+}

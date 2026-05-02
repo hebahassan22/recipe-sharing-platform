@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap');
+
+/* Full-page background */
+.pageContainer {
+  background: url("https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Keeps the background in place when scrolling */
+  background-repeat: no-repeat;
+  min-height: 100vh; /* Ensures it covers the whole page */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; /* Prevents content from touching edges */
+}
+
+/* Centered form container */
+.container {
+  flex-direction: column;
+  justify-content: center; /* Centers everything vertically */
+  align-items: center;
+  max-width: 550px;
+  width: 90%;
+  min-height: 550px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 40px;
+  backdrop-filter: blur(10px);
+  position: relative;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  -webkit-backdrop-filter: none; /* Ensures clarity */
+  backdrop-filter: none;
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+
+
+.container:hover {
+  transform: scale(1.01); /* Reduce scale to avoid distortion */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3); /* Keep a subtle effect */
+}
+
+/* 🔹 Heading */
+.title {
+  font-size: 35px;
+  font-weight: 700;
+  color: #333;
+  font-family: 'Playfair Display', serif; /* Apply the new font */
+  margin-bottom: 10px; /* Adds space below title */
+  letter-spacing: 2px; /* ✅ Increase space between letters */
+}
+.subtitle {
+  font-size: 25px;
+  color: #555;
+  font-family: 'Dancing Script', cursive; /* ✅ Cursive font */
+  margin-bottom: 20px;
+}
+
+/* 🔹 Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* Labels */
+.label {
+  text-align: left;
+  width: 100%;
+  font-weight: 600;
+  color: #333;
+  font-size: 18px;
+  padding-left: 5px;
+}
+
+/* 🔹 Input Fields */
+.input,
+.textarea,
+.fileInput,
+.select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif; /* Ensure font consistency */
+  transition: all 0.3s ease-in-out;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  border-color: #ff5733;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 87, 51, 0.5);
+}
+
+/* 🔹 Textarea */
+.textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* 🔹 File Input */
+/* File Upload Container */
+.fileContainer {
+  width: 98%;
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  justify-content: space-between;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 5px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 30px; /* 👈 Adds spacing below */
+}
+
+/* Hide default file input */
+.fileInput {
+  display: none;
+}
+
+/* Custom Choose File Button */
+.fileLabel {
+  width: 100%;
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: #333;
+  background-color: #fff;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease-in-out;
+}
+.fileLabel:hover {
+  background: #e8e8e8;
+}
+
+/* Selected File Name */
+.selectedFile {
+  font-size: 14px;
+  color: #666;
+  margin-left: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 70%;
+}
+
+
+/* Dropdown Container */
+.selectContainer {
+  position: relative;
+  width: 100%;
+}
+
+/* Modern Styled Select Dropdown */
+.select {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  border: 2px solid #ff6347; /* Theme-based border */
+  border-radius: 8px; /* Smooth corners */
+  background: #fff url("/icons/down-arrow.svg") no-repeat right 15px center;
+  background-size: 16px;
+  color: #333;
+  appearance: none; /* Remove default arrow */
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Arrow for Dropdown */
+.selectContainer::after {
+  content: "▼";
+  font-size: 14px;
+  color: #ff4500;
+  position: absolute;
+  right: 15px;
+  top: 40%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Hover & Focus Effects */
+.select:hover {
+  border-color: #ff4500;
+  box-shadow: 0 0 8px rgba(255, 69, 0, 0.3);
+}
+
+.select:focus {
+  border-color: #e63946;
+  outline: none;
+  box-shadow: 0 0 10px rgba(230, 57, 70, 0.5);
+}
+
+/* Dropdown Options */
+.select option {
+  background: #fff;
+  color: #333;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Optional: Mobile Optimization */
+@media (max-width: 768px) {
+  .select {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+}
+
+/* 🔹 Submit Button */
+.submitButton {
+  width: 100%; /* Full-width for a clean look */
+  padding: 12px 18px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff6b81, #ff4757); /* Gradient effect */
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 4px 10px rgba(255, 71, 87, 0.2); /* Soft glow */
+}
+
+.submitButton:hover {
+  background: linear-gradient(135deg, #ff4757, #e84118);
+  transform: scale(1.05); /* Slight pop effect */
+  box-shadow: 0 5px 15px rgba(255, 78, 50, 0.4);
+}
+
+.submitButton:disabled {
+  background: #ccc; /* Greyed out when disabled */
+  cursor: not-allowed;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* Adds space between inputs */
+  padding-bottom: 20px; /* Adds space at bottom */
+}
+/* 🔹 Error Message */
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* 🔹 Mobile Responsiveness */
+@media (max-width: 768px) {
+  .container {
+    max-width: 90%;
+    padding: 25px;
+  }
+  .title {
+    font-size: 26px;
+  }
+  .input,
+  .textarea,
+  .select {
+    font-size: 15px;
+    padding: 10px;
+  }
+  .submitButton {
+    font-size: 16px;
+    padding: 12px;
+  }
+}

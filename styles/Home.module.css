@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Poppins:wght@400;600;700&display=swap');
+
+/* 🔸 Base Setup */
+.container {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  max-width: 100vw;
+  background-color: #fffaf7;
+}
+
+/* 🔸 Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 1rem 1.5rem;
+  background-color: white;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 100vw; /* ✅ Prevent overflow */
+  box-sizing: border-box; /* ✅ Include padding in width */
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-shrink: 1;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.logoContainer img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.siteTitle {
+  font-size: 2rem;
+  font-family: "Allura", cursive;
+  color: #333;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 🔸 Navbar */
+.navbar {
+  flex-grow: 1;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.navbar ul {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.navbar ul li a {
+  color: #333;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+  white-space: nowrap;
+}
+
+.navbar ul li a:hover,
+.activeLink {
+  color: #f2876a;
+}
+
+.activeLink::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #f2876a;
+}
+
+/* 🔸 Mobile Nav */
+.menuToggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* 🔸 Hero Section */
+.heroContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10rem 2rem 5rem;
+  background: url('/hero-bg.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  position: relative;
+  min-height: 80vh;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.heroTextContainer {
+  max-width: 800px;
+  z-index: 1;
+}
+
+.heroText {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.heroText span {
+  color: #ffd700;
+}
+
+.subtext {
+  font-style: italic;
+  font-size: 1.2rem;
+  margin: 1rem 0 2rem;
+  color: #fff9e8;
+}
+
+.exploreButton {
+  background: #f2876a;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.6rem;
+  font-size: 1.1rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.exploreButton:hover {
+  background: #e26d54;
+}
+
+/* 🔸 About Section */
+.aboutSection {
+  background: #fff0eb;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.aboutSection h2 {
+  font-size: 2.3rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.aboutContent {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.highlight {
+  color: #f2876a;
+  font-weight: 600;
+}
+
+.brand {
+  color: #333;
+  font-weight: 700;
+}
+
+/* 🔸 Signup Section */
+.signupSection {
+  background: #ffffff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.signupSection h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.signupSection h2 span {
+  color: #f2876a;
+}
+
+.signupSection p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.signupButton,
+.loginButton,
+.skipButton {
+  padding: 0.75rem 1.6rem;
+  font-size: 1rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signupButton {
+  background: #f2876a;
+  color: white;
+}
+
+.signupButton:hover {
+  background: #e67658;
+}
+
+.loginButton {
+  background: #333;
+  color: white;
+}
+
+.loginButton:hover {
+  background: #111;
+}
+
+.skipButton {
+  background: transparent;
+  color: #f2876a;
+  border: 2px solid #f2876a;
+}
+
+.skipButton:hover {
+  background-color: rgba(242, 135, 106, 0.1);
+}
+
+/* 🔸 Footer */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.socialIcons a {
+  color: white;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #f2876a;
+}
+
+.backToTop {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: #f2876a;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 🔸 Responsive */
+@media (max-width: 768px) {
+  .menuToggle {
+    display: block;
+  }
+
+  .navbar {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    background: white;
+    width: 100%;
+    clip-path: circle(0px at 90% -10%);
+    transition: clip-path 0.5s ease-in-out;
+    z-index: 999;
+  }
+
+  .navbarOpen {
+    clip-path: circle(1000px at 90% -10%);
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    padding: 2rem 0;
+    gap: 1rem;
+  }
+
+  .heroText {
+    font-size: 2.1rem;
+  }
+
+  .siteTitle {
+    font-size: 2rem;
+  }
+
+  .heroTextContainer {
+    max-width: 90%;
+  }
+}

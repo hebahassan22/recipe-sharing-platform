@@ -1,0 +1,79 @@
+/* Centering the container */
+.container {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Title Styling */
+  .title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .title span {
+    color: orange;
+  }
+  
+  /* Subtitle Styling */
+  .subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  /* Button Container */
+  .buttonContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  /* General Button Styling */
+  .button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  /* Sign Up Button */
+  .signupButton {
+    background: orange;
+    color: white;
+  }
+  
+  .signupButton:hover {
+    background: darkorange;
+  }
+  
+  /* Login Button */
+  .loginButton {
+    background: #007bff;
+    color: white;
+  }
+  
+  .loginButton:hover {
+    background: #0056b3;
+  }
+  
+  /* Skip Button */
+  .skipButton {
+    background: gray;
+    color: white;
+  }
+  
+  .skipButton:hover {
+    background: darkgray;
+  }
+  

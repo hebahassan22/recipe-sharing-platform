@@ -1,0 +1,202 @@
+.profilePage {
+  padding: 2rem;
+  background: #f9f9f9;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+.banner {
+  background: linear-gradient(to right, #ff9966, #ff5e62);
+  border-radius: 1rem;
+  padding: 2rem;
+  color: white;
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  margin-bottom: 1rem;
+  transition: 0.3s ease;
+}
+
+.uploadInput {
+  margin: 1rem auto;
+  display: block;
+  font-size: 0.9rem;
+  color: white;
+}
+
+.bioSection {
+  margin-top: 1rem;
+}
+
+.bio {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.bioEdit {
+  width: 100%;
+  height: 80px;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-size: 1rem;
+  resize: none;
+  margin-bottom: 0.5rem;
+}
+
+.editButton,
+.saveButton,
+.logoutButton {
+  background-color: white;
+  color: #ff5e62;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 1.5rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.editButton:hover,
+.saveButton:hover,
+.logoutButton:hover {
+  background-color: #ffe3e3;
+}
+
+.logoutButton {
+  background-color: white;
+  color: #333;
+  margin-top: 1rem;
+}
+
+.section {
+  margin-bottom: 3rem;
+}
+
+.section h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #333;
+  border-left: 6px solid #ff5e62;
+  padding-left: 0.75rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.recipeCard {
+  background-color: white;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+
+.recipeCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+}
+
+.recipeImage {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.recipeCard h4 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.5rem;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 5rem;
+  font-size: 1.2rem;
+  color: #999;
+}
+.buttonGroup {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.editBtn, .deleteBtn {
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.editBtn {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.editBtn:hover {
+  background-color: #2563eb;
+}
+
+.deleteBtn {
+  background-color: #ef4444;
+  color: white;
+}
+
+.deleteBtn:hover {
+  background-color: #dc2626;
+}
+
+.viewBtn {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #f97316; /* vibrant orange (like #ff5733) */
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.viewBtn:hover {
+  background-color: #ea580c; /* darker shade on hover */
+}
+
+@media (max-width: 600px) {
+  .buttonGroup {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .editBtn,
+  .deleteBtn {
+    width: 100%;
+  }
+}
+
+
+
+
+
+

@@ -1,0 +1,219 @@
+.adminLayout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #fffaf7;
+  font-family: 'Inter', sans-serif;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #fde8e4;
+  padding: 2rem 1rem;
+  border-right: 2px solid #f3dad1;
+  position: fixed;
+  height: 100%;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #f2876a;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.nav {
+  list-style: none;
+  padding: 0;
+}
+
+.nav li {
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  background-color: #fff2ee;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #444;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.nav li:hover {
+  background-color: #fcd6cc;
+  color: #e86b51;
+}
+
+.nav .active {
+  background-color: #f2876a;
+  color: #fff;
+  font-weight: bold;
+}
+
+.mainContent {
+  margin-left: 240px;
+  padding: 2rem;
+  flex-grow: 1;
+}
+
+.adminHeading {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+/* Overview Section */
+.overviewSection {
+  margin-bottom: 3rem;
+}
+
+.overviewGrid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.statCard {
+  flex: 1;
+  min-width: 220px;
+  padding: 1.5rem;
+  background: #fff3f1;
+  border-left: 6px solid #f2876a;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.statCard h3 {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+.statCard p {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #f2876a;
+}
+
+/* Grid Display */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Info Cards */
+.card {
+  background-color: #fff5f2;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #f2876a;
+}
+
+.card p {
+  margin: 0.5rem 0;
+  color: #444;
+}
+
+/* Action Buttons */
+.deleteButton {
+  margin-top: 1rem;
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #ef4444;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.deleteButton:hover {
+  background-color: #dc2626;
+}
+
+.banButton {
+  margin-top: 0.5rem;
+  margin-left: auto;
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #facc15; /* amber-400 */
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.banButton:hover {
+  background-color: #eab308;
+}
+
+.userModeButton {
+  padding: 0.75rem 1rem;
+  background-color: #fde68a;
+  color: #333;
+  font-weight: 500;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: all 0.3s ease;
+}
+
+.userModeButton:hover {
+  background-color: #fcd34d;
+  color: #111;
+}
+
+.buttonRow {
+  display: flex;
+  justify-content: flex-start;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.editBtn {
+  background-color: #facc15; /* amber-400 */
+  margin-top: 1rem;
+  color: #333;
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.editBtn:hover {
+  background-color: #eab308; /* amber-500 */
+}
+
+.viewBtn {
+  background-color: #38bdf8; /* sky-400 */
+  color: white;
+  margin-top: 1rem;
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.viewBtn:hover {
+  background-color: #0ea5e9; /* sky-500 */
+}
+

@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap');
+
+/* 🔹 Full Page Background */
+.pageContainer {
+  background: url("https://images.pexels.com/photos/1640773/pexels-photo-1640773.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 40px 20px;
+}
+
+/* 🔹 Signup Box */
+.container {
+  flex-direction: column;
+  justify-content: center; /* Centers everything vertically */
+  align-items: center;
+  max-width: 550px; /* Slightly reduced width */
+  width: 90%;
+  min-height: 550px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 30px;  /* Reduced padding to decrease height */
+  backdrop-filter: blur(10px);
+  position: relative;
+  -webkit-backdrop-filter: none; /* Ensures clarity */
+  backdrop-filter: none;
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+
+.container:hover {
+  transform: scale(1.01); /* Reduce scale to avoid distortion */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3); /* Keep a subtle effect */
+}
+
+/* 🔹 Signup Heading */
+.title {
+  font-size: 35px;
+  font-weight: 700;
+  color: #333;
+  font-family: 'Playfair Display', serif; /* Apply the new font */
+  margin-bottom: 10px; /* Adds space below title */
+  letter-spacing: 1px;
+}
+.subtitle {
+  font-size: 25px;
+  color: #555;
+  margin-bottom: 20px;
+  font-family: 'Dancing Script', cursive; /* ✅ Cursive font */
+}
+
+/* 🔹 Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: flex-start; /* Aligns content to the left */
+  width: 100%; /* Ensures inputs take full width */
+}
+.label {
+  text-align: left;
+  width: 100%;
+  padding-left: 5px;
+  font-weight: 600;
+  color: #333;
+  font-size: 18px;
+}
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px; /* Space between inputs */
+  box-sizing: border-box;  /* Prevents padding from affecting width */
+}
+.input:focus {
+  border-color: #ff5733;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 87, 51, 0.5);
+}
+
+/* 🔹 Signup Button */
+.signupButton {
+  width: 100%;
+  padding: 12px 28px;
+  background: linear-gradient(to right, #ff7e5f, #ff4e50);
+  border: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif; /* Apply a clean modern font */
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.signupButton:hover {
+  background: linear-gradient(to right, #ff4e50, #ff7e5f);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 78, 50, 0.4);
+}
+
+/* 🔹 Skip Button */
+.skipButton {
+  width: 100%;
+  padding: 12px 28px;
+  background: gray;
+  border: none;
+  color: white;
+  font-size: 18px;
+  font-family: 'Poppins', sans-serif; /* Apply a clean modern font */
+  cursor: pointer;
+  border-radius: 25px;
+  transition: all 0.3s ease-in-out;
+}
+.skipButton:hover {
+  background: darkgray;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 78, 50, 0.4);
+}
+
+/* 🔹 Error Message */
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
